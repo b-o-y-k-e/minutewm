@@ -1,5 +1,5 @@
 # minutewm
-A simple X11 window manager in 12 lines of C.
+A simple X11 window manager in 12 lines of slightly readable C.
 
 To build it, you do need to use the gnu89 dialect.
 ```shell
